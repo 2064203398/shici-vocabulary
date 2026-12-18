@@ -1,4 +1,4 @@
-const COURSE_STORAGE_KEY = 'shici-active-course-v1';
+const COURSE_STORAGE_KEY = 'shici-active-course-v2';
 const COURSES = {
   cet4: {
     name: '大学英语四级',
@@ -423,7 +423,7 @@ function startApp() {
   elements.todayDate.textContent = new Intl.DateTimeFormat('en-US', {
     weekday: 'long', month: 'long', day: 'numeric',
   }).format(new Date()).toUpperCase();
-  let initialCourseId = 'cet4';
+  let initialCourseId = 'networking';
   try {
     const savedCourseId = localStorage.getItem(COURSE_STORAGE_KEY);
     if (Object.hasOwn(COURSES, savedCourseId)) initialCourseId = savedCourseId;
